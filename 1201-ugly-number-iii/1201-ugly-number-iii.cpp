@@ -14,7 +14,7 @@ public:
         abc= lcm(1LL*ab, 1LL*c);
         ll l=1;
         ll r=n*1LL*min(a,min(b,c));
-        ll result=2e9;
+        ll result=r;
         while(l<=r){
             ll mid= (l+r)/2;
             if(county(mid,a,b,c)>=n){
